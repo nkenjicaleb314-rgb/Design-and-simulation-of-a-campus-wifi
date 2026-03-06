@@ -1,0 +1,56 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Page-1" id="TIvvJP6tPCa-vs1spTq3">
+    <mxGraphModel dx="830" dy="511" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="upAfsjtVylRyRin6OnyH-1" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_cloud.svg;" value="" vertex="1">
+          <mxGeometry height="50" width="79.37" x="370" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-6" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="upAfsjtVylRyRin6OnyH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-2" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Modem_128x128.png;rotation=90;" value="" vertex="1">
+          <mxGeometry height="67.5" width="65" x="376.25" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-7" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="upAfsjtVylRyRin6OnyH-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-3" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Router_128x128.png" value="" vertex="1">
+          <mxGeometry height="57.5" width="80" x="370" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-4" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="upAfsjtVylRyRin6OnyH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-9" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="upAfsjtVylRyRin6OnyH-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-15" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410.5999999999999" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-16" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-17" edge="1" parent="1" source="upAfsjtVylRyRin6OnyH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="upAfsjtVylRyRin6OnyH-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-8" parent="1" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.wifi;pointerEvents=1" value="" vertex="1">
+          <mxGeometry height="41" width="68.7" x="376.25" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-12" parent="1" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.pc;" value="" vertex="1">
+          <mxGeometry height="70" width="78" x="381.3" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-13" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Laptop_128x128.png" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="590" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="upAfsjtVylRyRin6OnyH-14" parent="1" style="shape=mxgraph.networks2.icon;aspect=fixed;fillColor=#EDEDED;strokeColor=#000000;gradientColor=#5B6163;network2IconShadow=1;network2bgFillColor=none;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;network2Icon=mxgraph.networks2.pc;network2IconYOffset=-0.0593;network2IconW=0.9999;network2IconH=0.7096;" value="" vertex="1">
+          <mxGeometry height="55.48" width="78.18" x="180" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
